@@ -1,0 +1,98 @@
+기존 데이터 320개 로드. 이어서 수집 시작.
+
+총 2160개 조합 | 완료 320개 | 남은 1840개
+예상 소요: 약 8시간
+
+페이지 로드 중...
+API 헤더 캡처 중...
+헤더 캡처 완료: ['accept', 'accept-language', 'content-type', 'cookie', 'origin', 'referer', 'user-agent', 'x-requested-with', 'sec-ch-ua', 'sec-ch-ua-mobile', 'sec-ch-ua-platform']
+WAF 쿨다운 대기 중 (20초)...
+
+미수집 항목: 1840개 → 수집 시작
+
+  ⚠️  WAF 차단 → 60초 대기 후 재시도 (1/2)...
+  ⚠️  WAF 차단 → 120초 대기 후 재시도 (2/2)...
+  ⚠️  3회 모두 차단 → 건너뜀
+[1/1840] ✗ 남 22세 뇌심 30년만기 30년납 2000만 → 미지원 or WAF 차단
+  → 중간 저장: 320개
+  ⚠️  WAF 차단 → 60초 대기 후 재시도 (1/2)...
+  ⚠️  WAF 차단 → 120초 대기 후 재시도 (2/2)...
+  ⚠️  3회 모두 차단 → 건너뜀
+[2/1840] ✗ 남 24세 뇌심 20년만기 20년납 1000만 → 미지원 or WAF 차단
+  → 중간 저장: 320개
+  ⚠️  WAF 차단 → 60초 대기 후 재시도 (1/2)...
+  ⚠️  WAF 차단 → 120초 대기 후 재시도 (2/2)...
+Traceback (most recent call last):
+  File "/Users/gloria/Downloads/creaiit-trackb-3-master/scraper/collect_yt01_full.py", line 505, in <module>
+    print(f"\n=== 완료 ===")
+    ^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/Users/gloria/Downloads/creaiit-trackb-3-master/scraper/collect_yt01_full.py", line 453, in main
+    record = await fetch_premium(
+             ^^^^^^^^^^^^^^^^^^^^
+        page, gender_code, age, plan, ins_term, pay_term, amount, api_headers
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/gloria/Downloads/creaiit-trackb-3-master/scraper/collect_yt01_full.py", line 319, in fetch_premium
+    text = await call_premium_api(page, payload, api_headers)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gloria/Downloads/creaiit-trackb-3-master/scraper/collect_yt01_full.py", line 241, in call_premium_api
+    return await page.evaluate(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<13 lines>...
+    )
+    ^
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/async_api/_generated.py", line 8567, in evaluate
+    await self._impl_obj.evaluate(
+        expression=expression, arg=mapping.to_impl(arg)
+    )
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/_impl/_page.py", line 464, in evaluate
+    return await self._main_frame.evaluate(expression, arg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/_impl/_frame.py", line 320, in evaluate
+    await self._channel.send(
+    ...<6 lines>...
+    )
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.evaluate: Target page, context or browser has been closed
+age.evaluate(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<13 lines>...
+    )
+    ^
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/async_api/_generated.py", line 8567, in evaluate
+    await self._impl_obj.evaluate(
+        expression=expression, arg=mapping.to_impl(arg)
+    )
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/_impl/_page.py", line 464, in evaluate
+    return await self._main_frame.evaluate(expression, arg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/_impl/_frame.py", line 320, in evaluate
+    await self._channel.send(
+    ...<6 lines>...
+    )
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/homebrew/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.evaluate: Target page, context or browser has been closed

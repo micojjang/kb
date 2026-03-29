@@ -1,0 +1,78 @@
+[
+  {
+    "url": "https://www.kblife.co.kr/api/insuranceplan/premium-calculate",
+    "payload": {
+      "productCode": "314700102",
+      "productCode2": "",
+      "birthday": "20010826",
+      "genderCode": "1",
+      "isVariable": false,
+      "isAnnuity": false,
+      "pcOnline": true,
+      "keywords": [
+        "표준체",
+        "비흡연체",
+        "건강체"
+      ],
+      "prmumCalMthdTpCd": "1",
+      "prodCrncCd": "410",
+      "grade": ""
+    }
+  },
+  {
+    "url": "https://www.kblife.co.kr/api/insuranceplan/premium-calculate",
+    "payload": {
+      "productCode": "314700102",
+      "productCode2": "",
+      "birthday": "20010826",
+      "genderCode": "1",
+      "isVariable": false,
+      "isAnnuity": false,
+      "pcOnline": true,
+      "keywords": [
+        "표준체",
+        "비흡연체",
+        "건강체"
+      ],
+      "isReCal": "true",
+      "entryAmount": 100000000,
+      "paymentMethod": "4",
+      "insuranceTerm": 10,
+      "insuranceTermType": "1",
+      "paymentTerm": 10,
+      "paymentTermType": "1",
+      "annuityStartAge": 10,
+      "annuityGuaranteeTerm": null,
+      "prmumCalMthdTpCd": "1",
+      "prodCrncCd": "410"
+    }
+  },
+  {
+    "url": "https://www.kblife.co.kr/api/insuranceplan/premium-calculate",
+    "payload": {
+      "productCode": "314700102",
+      "productCode2": "",
+      "birthday": "20010826",
+      "genderCode": "1",
+      "isVariable": false,
+      "isAnnuity": false,
+      "pcOnline": true,
+      "keywords": [
+        "표준체",
+        "비흡연체",
+        "건강체"
+      ],
+      "isReCal": "true",
+      "entryAmount": 100000000,
+      "paymentMethod": "5",
+      "insuranceTerm": 10,
+      "insuranceTermType": "1",
+      "paymentTerm": 10,
+      "paymentTermType": "1",
+      "annuityStartAge": 10,
+      "annuityGuaranteeTerm": null,
+      "prmumCalMthdTpCd": "1",
+      "prodCrncCd": "410"
+    }
+  }
+]

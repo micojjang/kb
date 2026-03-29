@@ -1,0 +1,88 @@
+[
+  {
+    "url": "https://www.kblife.co.kr/api/insuranceplan/premium-calculate",
+    "method": "POST",
+    "payload": {
+      "productCode": "316100104",
+      "productCode2": "",
+      "birthday": "20010826",
+      "genderCode": "1",
+      "isVariable": false,
+      "isAnnuity": false,
+      "pcOnline": true,
+      "keywords": [],
+      "prmumCalMthdTpCd": "1",
+      "prodCrncCd": "410",
+      "grade": ""
+    }
+  },
+  {
+    "url": "https://www.kblife.co.kr/api/insuranceplan/premium-calculate",
+    "method": "POST",
+    "payload": {
+      "productCode": "316100104",
+      "birthday": "20010826",
+      "genderCode": "1",
+      "isVariable": "false",
+      "isAnnuity": "false",
+      "pcOnline": "true",
+      "isReCal": "true",
+      "entryAmount": 10000000,
+      "paymentMethod": "3",
+      "insuranceTerm": "100",
+      "insuranceTermType": "2",
+      "paymentTerm": "100",
+      "paymentTermType": "2",
+      "annuityStartAge": "100",
+      "annuityGuaranteeTerm": null,
+      "prmumCalMthdTpCd": "1",
+      "prodCrncCd": "410"
+    }
+  },
+  {
+    "url": "https://www.kblife.co.kr/api/insuranceplan/premium-calculate",
+    "method": "POST",
+    "payload": {
+      "productCode": "316100104",
+      "birthday": "20010826",
+      "genderCode": "1",
+      "isVariable": "false",
+      "isAnnuity": "false",
+      "pcOnline": "true",
+      "isReCal": "true",
+      "entryAmount": 10000000,
+      "paymentMethod": "3",
+      "insuranceTerm": "80",
+      "insuranceTermType": "2",
+      "paymentTerm": "80",
+      "paymentTermType": "2",
+      "annuityStartAge": "80",
+      "annuityGuaranteeTerm": null,
+      "prmumCalMthdTpCd": "1",
+      "prodCrncCd": "410"
+    }
+  },
+  {
+    "url": "https://www.kblife.co.kr/api/insuranceplan/premium-calculate",
+    "method": "POST",
+    "payload": {
+      "productCode": "316100104",
+      "birthday": "20010826",
+      "genderCode": "1",
+      "isVariable": "false",
+      "isAnnuity": "false",
+      "pcOnline": "true",
+      "isReCal": "true",
+      "entryAmount": 10000000,
+      "paymentMethod": "3",
+      "insuranceTerm": "100",
+      "insuranceTermType": "2",
+      "paymentTerm": "100",
+      "paymentTermType": "2",
+      "annuityStartAge": "100",
+      "annuityGuaranteeTerm": null,
+      "prmumCalMthdTpCd": "1",
+      "prodCrncCd": "410"
+    }
+  }
+]

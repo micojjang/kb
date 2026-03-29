@@ -1,0 +1,48 @@
+{
+  "headers": {
+    "accept": "application/json, text/javascript, */*; q=0.01",
+    "content-type": "application/json;charset=UTF-8",
+    "cookie": "SESSION=NDEzMmNlZTAtOGZmYi00NzA5LWEwODEtYTcxYjkyMGQ0NjYz; _fcOM={\"k\":\"e22b6edf16d94213-4e330d3a19d300af02e-286c\",\"i\":\"1.240.99.140.5161104\",\"r\":1774627597372}; m_sid=%7C1774627597928; m_s_start=1774627597928; _m_uid=2fc4dfea-8b6d-32fe-944f-4fa07ca49200; _m_uidt=S; _m_uid_type=A; _m_analytics_off=true; _M_CS[T]=1; productId=501615945; depth3=; depth4=; depth1=%uC628%uB77C%uC778%uBCF4%uD5D8; depth2=%uBCF4%uD5D8%uC0C1%uC138; _ga=GA1.3.1259210449.1774627600; _gid=GA1.3.2083333129.1774627601; _gat_gtag_UA_124818030_3=1; _ga_9XMYJ3XQF2=GS2.1.s1774627600$o1$g1$t1774627610$j50$l0$h0; _ga_T0WVH888J3=GS2.1.s1774627600$o1$g1$t1774627610$j50$l0$h0",
+    "origin": "https://www.kblife.co.kr",
+    "referer": "https://www.kblife.co.kr/insurance-product/productDetails.do?linkCd=ON_PD_YT_01&productType=5",
+    "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "x-requested-with": "XMLHttpRequest",
+    "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+    "sec-ch-ua-mobile": "?0",
+    "sec-ch-ua-platform": "\"macOS\""
+  },
+  "init_responses": [
+    {
+      "payload": "{\"productCode\":\"331600104\",\"productCode2\":\"\",\"birthday\":\"19860101\",\"genderCode\":\"1\",\"isVariable\":false,\"isAnnuity\":false,\"pcOnline\":true,\"keywords\":[],\"prmumCalMthdTpCd\":\"1\",\"prodCrncCd\":\"410\",\"grade\":\"\",\"planName\":\"뇌심\"}",
+      "response": "{\"results\":[\"502479564\"]}"
+    },
+    {
+      "payload": "{\"productCode\":\"331600104\",\"productCode2\":\"\",\"birthday\":\"19860101\",\"genderCode\":\"1\",\"isVariable\":false,\"isAnnuity\":false,\"pcOnline\":true,\"keywords\":[],\"prmumCalMthdTpCd\":\"1\",\"prodCrncCd\":\"410\",\"grade\":\"\",\"planName\":\"입원\"}",
+      "response": "{\"results\":[\"502479577\"]}"
+    },
+    {
+      "payload": "{\"productCode\":\"331600104\",\"birthday\":\"19860101\",\"genderCode\":\"1\",\"isVariable\":false,\"isAnnuity\":false,\"pcOnline\":true,\"keywords\":[],\"prmumCalMthdTpCd\":\"1\",\"prodCrncCd\":\"410\",\"grade\":\"\",\"planName\":\"든든\",\"isReCal\":\"true\",\"entryAmount\":10000000,\"paymentMethod\":\"3\",\"insuranceTerm\":\"10\",\"insuranceTermType\":\"1\",\"paymentTerm\":\"10\",\"paymentTermType\":\"1\",\"annuityStartAge\":null,\"annuityGuaranteeTerm\":null}",
+      "response": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td></td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td></td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<td></td>\r\n</tr>\r\n</table>\r\n</center>\r\n<br>"
+    },
+    {
+      "payload": "{\"productCode\":\"331600104\",\"birthday\":\"19860101\",\"genderCode\":\"1\",\"isVariable\":false,\"isAnnuity\":false,\"pcOnline\":true,\"keywords\":[],\"prmumCalMthdTpCd\":\"1\",\"prodCrncCd\":\"410\",\"grade\":\"\",\"planName\":\"든든\",\"isReCal\":\"true\",\"entryAmount\":10000000,\"paymentMethod\":\"3\",\"insuranceTerm\":\"10\",\"insuranceTermType\":\"1\",\"paymentTerm\":\"10\",\"paymentTermType\":\"1\",\"annuityStartAge\":null,\"annuityGuaranteeTerm\":null}",
+      "response": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td>2026-03-28 01:07:01</td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td>1.240.99.140</td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<td>https://www.kblife.co.kr/api/insuranceplan/premium-calculate</td>\r\n</tr>\r\n</table>\r\n</center>\r\n<br>"
+    },
+    {
+      "payload": "{\"productCode\":\"331600104\",\"birthday\":\"19860101\",\"genderCode\":\"1\",\"isVariable\":false,\"isAnnuity\":false,\"pcOnline\":true,\"keywords\":[],\"prmumCalMthdTpCd\":\"1\",\"prodCrncCd\":\"410\",\"grade\":\"\",\"planName\":\"든든\",\"isReCal\":\"true\",\"entryAmount\":10000000,\"paymentMethod\":\"3\",\"insuranceTerm\":\"20\",\"insuranceTermType\":\"1\",\"paymentTerm\":\"20\",\"paymentTermType\":\"1\",\"annuityStartAge\":null,\"annuityGuaranteeTerm\":null}",
+      "response": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td>2026-03-28 01:07:03</td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td>1.240.99.140</td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<td>https://www.kblife.co.kr/api/insuranceplan/premium-calculate</td>\r\n</tr>\r\n</table>\r\n</center>\r\n<br>"
+    },
+    {
+      "payload": "{\"productCode\":\"331600104\",\"productCode2\":\"\",\"birthday\":\"19860101\",\"genderCode\":\"1\",\"isVariable\":false,\"isAnnuity\":false,\"pcOnline\":true,\"keywords\":[],\"prmumCalMthdTpCd\":\"1\",\"prodCrncCd\":\"410\",\"grade\":\"\",\"planName\":\"든든\"}",
+      "response": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td>2026-03-28 01:07:04</td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td>1.240.99.140</td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<td>https://www.kblife.co.kr/api/insuranceplan/premium-calculate</td>\r\n</tr>\r\n</table>\r\n</center>\r\n<br>"
+    },
+    {
+      "payload": "{\"productCode\":\"331600104\",\"productCode2\":\"\",\"birthday\":\"19860101\",\"genderCode\":\"1\",\"isVariable\":false,\"isAnnuity\":false,\"pcOnline\":true,\"keywords\":[],\"prmumCalMthdTpCd\":\"1\",\"prodCrncCd\":\"410\",\"grade\":\"\",\"planName\":\"실속\"}",
+      "response": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td>2026-03-28 01:07:05</td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td>1.240.99.140</td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<td>https://www.kblife.co.kr/api/insuranceplan/premium-calculate</td>\r\n</tr>\r\n</table>\r\n</center>\r\n<br>"
+    },
+    {
+      "payload": "{\"productCode\":\"331600104\",\"birthday\":\"19860101\",\"genderCode\":\"1\",\"isVariable\":false,\"isAnnuity\":false,\"pcOnline\":true,\"keywords\":[],\"prmumCalMthdTpCd\":\"1\",\"prodCrncCd\":\"410\",\"grade\":\"\",\"planName\":\"든든\",\"isReCal\":\"true\",\"entryAmount\":10000000,\"paymentMethod\":\"3\",\"insuranceTerm\":\"30\",\"insuranceTermType\":\"1\",\"paymentTerm\":\"30\",\"paymentTermType\":\"1\",\"annuityStartAge\":null,\"annuityGuaranteeTerm\":null}",
+      "response": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td>2026-03-28 01:07:05</td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td>1.240.99.140</td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<td>https://www.kblife.co.kr/api/insuranceplan/premium-calculate</td>\r\n</tr>\r\n</table>\r\n</center>\r\n<br>"
+    }
+  ]
+}

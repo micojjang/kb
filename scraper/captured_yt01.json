@@ -1,0 +1,14 @@
+{
+  "all_requests": [],
+  "page_state": {
+    "url": "https://www.kblife.co.kr/insurance-product/productDetails.do?linkCd=ON_PD_YT_01&productType=5",
+    "modalState": {},
+    "visibleSections": [],
+    "scrollHeight": 900
+  },
+  "recal_elements": {
+    "insuranceTermListAfterCalc": [],
+    "paymentTermListAfterCalc": [],
+    "visibleButtons": []
+  }
+}

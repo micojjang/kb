@@ -1,0 +1,527 @@
+{
+  "captured_api_calls": [
+    {
+      "url": "https://www.kblife.co.kr/api/insuranceplan/premium-calculate",
+      "payload": {
+        "productCode": "",
+        "birthday": "19800101",
+        "genderCode": "1",
+        "isVariable": false,
+        "isAnnuity": false,
+        "pcOnline": true,
+        "keywords": [],
+        "prmumCalMthdTpCd": "1",
+        "prodCrncCd": "410",
+        "grade": ""
+      }
+    }
+  ],
+  "btn_info": [
+    {
+      "tag": "A",
+      "text": "보험료 납입",
+      "id": "102021",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-payment/payPremiumSelectContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료 자동이체",
+      "id": "102031",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-contract/updatePremiumEtransferSelectContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료 납입(일시)중지",
+      "id": "102037",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-contract/stopPremiumPaymentSelectContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "자동대출로 보험료납입 신청/해지",
+      "id": "502033",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-contract/requestAplRqstRescsn.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "연금저축 보험료감액/증액",
+      "id": "102036",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-contract/increaseReducePremiumSelectContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료잔액증명서",
+      "id": "102102",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/document-form/premiumBalanceCertificateContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료 납입증명서(월별)",
+      "id": "102104",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/document-form/requestPaymentCertificateContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료 산출증명서",
+      "id": "102109",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/document-form/requestCalculationCertificateContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "변액보험료 세부내역확인서",
+      "id": "102128",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/document-form/varPrmumCertificateContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "셀프 연금계산기",
+      "id": "",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-anuty/anutyAnalCalLanding.do",
+      "visible": true,
+      "x": 656,
+      "y": 291
+    },
+    {
+      "tag": "A",
+      "text": "보험료 납입",
+      "id": "102021",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-payment/payPremiumSelectContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료 자동이체",
+      "id": "102031",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-contract/updatePremiumEtransferSelectContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료 납입(일시)중지",
+      "id": "102037",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-contract/stopPremiumPaymentSelectContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "자동대출로 보험료납입 신청/해지",
+      "id": "502033",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-contract/requestAplRqstRescsn.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "연금저축 보험료감액/증액",
+      "id": "102036",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-contract/increaseReducePremiumSelectContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료잔액증명서",
+      "id": "102102",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/document-form/premiumBalanceCertificateContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료 납입증명서(월별)",
+      "id": "102104",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/document-form/requestPaymentCertificateContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료 산출증명서",
+      "id": "102109",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/document-form/requestCalculationCertificateContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "변액보험료 세부내역확인서",
+      "id": "102128",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/document-form/varPrmumCertificateContract.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "셀프 연금계산기",
+      "id": "",
+      "className": "depth-3 sub-link menuLink",
+      "onclick": "",
+      "href": "/insurance-anuty/anutyAnalCalLanding.do",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "BUTTON",
+      "text": "예상보험료 계산하기",
+      "id": "calculateResult",
+      "className": "button-cal",
+      "onclick": "",
+      "href": "",
+      "visible": true,
+      "x": 890,
+      "y": 707
+    },
+    {
+      "tag": "A",
+      "text": "보험료계산",
+      "id": "",
+      "className": "",
+      "onclick": "",
+      "href": "#calculationResultContent",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "A",
+      "text": "보험료계산",
+      "id": "",
+      "className": "",
+      "onclick": "",
+      "href": "#calculationResultContentPok",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "BUTTON",
+      "text": "보험료 재계산하기",
+      "id": "reCalculateButton",
+      "className": "btn-join type2",
+      "onclick": "",
+      "href": "",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "BUTTON",
+      "text": "확인",
+      "id": "buttonCalculationForOnlineHealth",
+      "className": "btn-4x btn-yellow",
+      "onclick": "",
+      "href": "",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "BUTTON",
+      "text": "확인",
+      "id": "buttonCalculationForOnlinProductType",
+      "className": "btn-4x btn-yellow ",
+      "onclick": "",
+      "href": "",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "BUTTON",
+      "text": "다시 계산하기",
+      "id": "",
+      "className": "btn-4x btn-yellow recalculate-proc",
+      "onclick": "",
+      "href": "",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "BUTTON",
+      "text": "다시 계산하기",
+      "id": "",
+      "className": "btn-4x btn-yellow recalculate-proc",
+      "onclick": "",
+      "href": "",
+      "visible": false,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "modal_info": {
+    "found": true,
+    "display": "none",
+    "visibility": "visible",
+    "opacity": "1",
+    "width": 0,
+    "height": 0,
+    "className": "modal premium-calculator"
+  },
+  "form_info": {
+    "#premiumCalculatorPop": {
+      "id": "premiumCalculatorPop",
+      "display": "none",
+      "selects": [],
+      "inputs": [],
+      "radios": [],
+      "lists": []
+    },
+    ".premium-calculator": {
+      "id": "premiumCalculatorPop",
+      "display": "none",
+      "selects": [],
+      "inputs": [],
+      "radios": [],
+      "lists": []
+    },
+    "#popup_premiumCalculator": {
+      "id": "popup_premiumCalculator",
+      "display": "block",
+      "selects": [],
+      "inputs": [],
+      "radios": [],
+      "lists": []
+    },
+    "[id*=\"calculat\"]": {
+      "id": "calculateResult",
+      "display": "block",
+      "selects": [],
+      "inputs": [],
+      "radios": [],
+      "lists": []
+    },
+    "[class*=\"calculat\"]": {
+      "id": "",
+      "display": "inline-block",
+      "selects": [],
+      "inputs": [],
+      "radios": [],
+      "lists": []
+    }
+  },
+  "term_info": {
+    "insuranceTerms": {
+      "tagName": "UL",
+      "innerHTML": "<li class=\"\"><a href=\"#\" index=\"0\">10년 만기</a></li><li class=\"\"><a href=\"#\" index=\"1\">20년 만기</a></li><li class=\"\"><a href=\"#\" index=\"2\">30년 만기</a></li>",
+      "display": "none"
+    },
+    "paymentTerms": {
+      "tagName": "UL",
+      "innerHTML": "\n                                                    <li><a href=\"javascript:void(0);\"></a></li>\n                                                ",
+      "display": "none"
+    },
+    "selectInsuranceTerm": {
+      "tagName": "A",
+      "innerHTML": "보험기간을 선택해 주세요",
+      "display": "block"
+    },
+    "selectPaymentTerm": {
+      "tagName": "A",
+      "innerHTML": "선택해 주세요",
+      "display": "block"
+    },
+    "insuranceTermsWrap": {
+      "tagName": "DD",
+      "innerHTML": "\n                                        <div class=\"form-wrap\">\n                                            <div class=\"select-box no-autoinit\">\n                                                <a id=\"selectInsuranceTerm\" class=\"anchor\" href=\"javascript:void(0);\" title=\"보험기간 선택\" aria-expanded=\"false\" role=\"button\">보험기간을 선택해 주세요</a>\n                                                <ul id=\"insuranceTerms\" class=\"panel\"><li class=\"\"><a href=\"#\" index=\"0\">10년 만기</a></li><li class=\"\"><a href=\"#\" index",
+      "display": "block"
+    },
+    "paymentTermsWrap": {
+      "tagName": "DD",
+      "innerHTML": "\n                                        <div class=\"form-wrap\">\n                                            <div class=\"select-box no-autoinit\">\n                                                <a id=\"selectPaymentTerm\" class=\"anchor\" href=\"javascript:void(0);\" title=\"납입기간 선택\">선택해 주세요</a>\n                                                <ul id=\"paymentTerms\" class=\"panel\">\n                                                    <li><a href=\"javascript:void(0);\"></a></li>\n                             ",
+      "display": "block"
+    },
+    "DL#mainAmountLayer": {
+      "type": "DL",
+      "value": null,
+      "innerHTML": "\n                                    <dt>일반사망보험금</dt>\n                                    <dd>\n                                        <div class=\"form-wrap\">\n                                            <input type=\"text\" id=\"mainAmount\" num-comma=\"\" class=\"input-txt\" title=\"가입금액\" placeholder=\"\" max"
+    },
+    "INPUT#mainAmount": {
+      "type": "text",
+      "value": "",
+      "innerHTML": ""
+    },
+    "SPAN#mainAmountUnit": {
+      "type": "SPAN",
+      "value": null,
+      "innerHTML": "만원"
+    },
+    "DL#mainAmountLayer2": {
+      "type": "DL",
+      "value": null,
+      "innerHTML": " <!-- 가입금액 착한암보험  2023.03.13 -->\n                                    <dt>\n                                        가입금액\n                                        <div class=\"tooltip\">\n                                            <a href=\"javascript:void(0);\" class=\"anchor\" aria-expanded=\"false\"><span cl"
+    },
+    "DIV#mainAmountTooltip": {
+      "type": "DIV",
+      "value": null,
+      "innerHTML": ""
+    },
+    "DD#mainAmount2Wrap": {
+      "type": "DD",
+      "value": null,
+      "innerHTML": "\n                                        <div class=\"form-wrap\">\n                                            <div class=\"select-box no-autoinit\" style=\"display: inline-block;\">\n                                                <a id=\"mainAmount2\" class=\"anchor\" href=\"javascript:void(0);\" title=\"가입금액 선"
+    },
+    "A#mainAmount2": {
+      "type": "A",
+      "value": null,
+      "innerHTML": "선택해 주세요"
+    },
+    "UL#selectAmount": {
+      "type": "UL",
+      "value": null,
+      "innerHTML": "\n                                                    <li><a href=\"javascript:void(0);\" index=\"0\">1,000</a></li>\n                                                    <li><a href=\"javascript:void(0);\" index=\"1\">2,000</a></li>\n                                                    <li><a href=\"javascript:v"
+    },
+    "DIV#mainAmountWarningArea": {
+      "type": "DIV",
+      "value": null,
+      "innerHTML": "\n                                <p class=\"info-txt01\">KB라이프생명은 생명보험사로서 일반사망보험금이 최소금액으로 설정되어 있습니다.</p>\n                                <p id=\"mainAmountWarning\" class=\"massg\" style=\"display:none;\">주계약보다 선택특약의 금액이 높으니 선택특약의 가입금액을 수정해 주세요.</p>\n                            "
+    },
+    "P#mainAmountWarning": {
+      "type": "P",
+      "value": null,
+      "innerHTML": "주계약보다 선택특약의 금액이 높으니 선택특약의 가입금액을 수정해 주세요."
+    }
+  },
+  "product_codes_from_js": [
+    "OF_PD_NL_00",
+    "OF_PD_OI_04",
+    "OF_PD_OI_03",
+    "OF_PD_CK_01",
+    "OF_PD_CK_02",
+    "OF_PD_SP_04",
+    "OF_PD_TR_01",
+    "OF_PD_TR_02",
+    "OF_PD_NL_01",
+    "OF_PD_YJ_01",
+    "OF_PR_LP_01",
+    "OF_PD_YJ_02",
+    "OF_PR_SM_01",
+    "OF_PR_LV_01",
+    "OF_PD_VB_02",
+    "OF_PD_VB_01",
+    "OF_PD_JB_01",
+    "ON_PD_YG_01",
+    "OF_PD_JB_02",
+    "ON_PD_YT_01",
+    "ON_PD_SR_01",
+    "ON_PD_NP_01",
+    "ON_PD_TF_01",
+    "ON_PD_TG_01",
+    "ON_PD_KC_01",
+    "OF_PD_DU_02",
+    "OF_PD_DU_01",
+    "OF_PD_GC_01",
+    "OF_PD_MI_01",
+    "OF_PD_OI_01",
+    "OF_PD_OI_02",
+    "OF_PD_DW_02",
+    "OF_PR_TI_01",
+    "OF_PR_LP_02",
+    "OF_PD_SP_03",
+    "OF_PD_DB_01",
+    "OF_PD_TL_02",
+    "OF_PD_TL_01",
+    "OF_PR_CR_01",
+    "OF_PR_LR_03",
+    "OF_PD_GR_02",
+    "OF_PD_GR_01",
+    "OF_PD_GC_02",
+    "OF_PD_PB_01",
+    "OF_PD_DS_01",
+    "OF_PD_DW_03",
+    "OF_PD_DB_02",
+    "OF_PD_SB_01",
+    "OF_PD_DW_01"
+  ],
+  "link_result": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td>2026-03-28 00:49:14</td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td>1.240.99.140</td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<td>https://www.kblife.co.kr/api/insuranceplan/products</td>\r\n</tr>\r\n</table>\r\n</center>\r\n<br>",
+  "product_list_result": {
+    "/api/insuranceplan/products?productType=5&linkCd=ON_PD_YT_01": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td>2026-03-28 00:49:14</td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td>1.240.99.140</td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<t",
+    "/api/insuranceplan/productInfo?linkCd=ON_PD_YT_01": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td>2026-03-28 00:49:15</td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td>1.240.99.140</td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<t",
+    "/api/insurancePlan/premium-calculate/productCode?linkCd=ON_PD_YT_01": "<br>\r\n<br>\r\n<center>\r\n<h2>\r\nThe request / response that are contrary to the Web firewall security policies have been blocked.\r\n</h2>\r\n<table>\r\n<tr>\r\n<td>Detect time</td>\r\n<td>2026-03-28 00:49:15</td>\r\n</tr>\r\n<tr>\r\n<td>Detect client IP</td>\r\n<td>1.240.99.140</td>\r\n</tr>\r\n<tr>\r\n<td>Detect URL</td>\r\n<t"
+  },
+  "calc_js": [
+    {
+      "script_idx": 13,
+      "matches": [
+        " view.current.param.productCode = '';\n    view.current.param.calculationIds = ''"
+      ]
+    }
+  ]
+}
