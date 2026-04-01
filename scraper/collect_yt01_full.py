@@ -111,6 +111,7 @@ def load_existing(path: str) -> tuple[list[dict], set]:
         (r["gender"], r["age"], r["plan_name"], r["insurance_term"],
          r["payment_term"], r["entry_amount_만"])
         for r in rows
+        if r.get("monthly_premium") and int(r["monthly_premium"]) > 0
     }
     return rows, done
 
@@ -196,6 +197,29 @@ async def capture_api_headers(page) -> dict:
         await route.continue_()
 
     await page.route("**/*premium-calculate*", intercept)
+
+    # 팝업/모달 전체 닫기 (간편심사, 공지, 쿠키 등)
+    await page.evaluate("""() => {
+        const closeTexts = ['닫기', '확인', '오늘 하루 보지 않기', '오늘하루', '유병자', '검진대상', '×', 'X', 'close'];
+        // 보이는 모달/팝업 레이어부터 처리
+        const layers = document.querySelectorAll('.popup, .modal, .layer-popup, [class*="popup"], [class*="modal"], [class*="layer"], [id*="popup"], [id*="modal"]');
+        layers.forEach(layer => {
+            if (layer.offsetParent === null) return; // 숨겨진 요소 제외
+            const btns = Array.from(layer.querySelectorAll('button, a, [role="button"]'));
+            const closeBtn = btns.find(b => closeTexts.some(t => b.textContent.trim().includes(t)));
+            if (closeBtn) closeBtn.click();
+        });
+        // 전역 버튼 중 닫기 패턴
+        const allBtns = Array.from(document.querySelectorAll('button, a'));
+        const popupClose = allBtns.find(b =>
+            b.textContent.includes('유병자') ||
+            b.textContent.includes('검진대상') ||
+            (b.closest('.popup, .modal, [class*="popup"], [class*="modal"]') &&
+             closeTexts.some(t => b.textContent.trim().includes(t)))
+        );
+        if (popupClose) popupClose.click();
+    }""")
+    await asyncio.sleep(1.5)
 
     # 생년월일 / 성별 입력 후 계산 버튼 클릭
     await page.evaluate("""() => {
@@ -402,18 +426,29 @@ async def main():
     print(f"예상 소요: 약 {remaining * (DELAY_MIN + DELAY_MAX) // 2 // 3600}시간\n")
 
     async with async_playwright() as p:
-        browser = await p.chromium.launch(
-            headless=True,
-            args=[
-                "--disable-blink-features=AutomationControlled",
-                "--no-sandbox",
-                "--disable-dev-shm-usage",
-            ],
-            ignore_default_args=["--enable-automation"],
-        )
+        # 실제 Chrome에 연결 (WAF 우회)
+        # 먼저 터미널에서 실행:
+        # /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome \
+        #   --remote-debugging-port=9222 --user-data-dir=/tmp/kb-collect --no-first-run
+        browser = await p.chromium.connect_over_cdp("http://localhost:9222")
 
-        print("페이지 로드 중...")
-        ctx, page = await load_page(browser)
+        # 기존 Chrome 컨텍스트 사용 (실제 사용자 세션/쿠키 그대로)
+        contexts = browser.contexts
+        ctx = contexts[0] if contexts else await browser.new_context()
+
+        # 이미 열린 KB Life 탭 재사용 (팝업을 미리 닫아둔 상태 유지)
+        existing_pages = ctx.pages
+        kb_page = next((p for p in existing_pages if "kblife.co.kr" in p.url), None)
+        if kb_page:
+            print(f"기존 KB Life 탭 재사용: {kb_page.url}")
+            page = kb_page
+        else:
+            print("KB Life 페이지 로드 중...")
+            page = await ctx.new_page()
+            await page.goto(TARGET_URL, wait_until="networkidle", timeout=60_000)
+            print("팝업이 있으면 직접 닫아주세요. 10초 대기...")
+            await asyncio.sleep(10)
+
         print("API 헤더 캡처 중...")
         api_headers = await capture_api_headers(page)
         print(f"헤더 캡처 완료: {list(api_headers.keys())}")
@@ -431,10 +466,14 @@ async def main():
         api_call_count = 0
 
         async def refresh_context():
-            nonlocal ctx, page, api_headers
-            await ctx.close()
-            print("  → 컨텍스트 갱신: 페이지 로드 중...")
-            ctx, page = await load_page(browser)
+            nonlocal api_headers
+            # 페이지 reload → 새 SESSION 쿠키 발급 (팝업은 첫 방문 후 재발생 안 함)
+            print("  → 세션 갱신 중 (페이지 reload)...")
+            try:
+                await page.reload(wait_until="networkidle", timeout=60_000)
+            except Exception as e:
+                print(f"  → reload 오류 무시: {e}")
+            await asyncio.sleep(3)
             api_headers = await capture_api_headers(page)
             print(f"  → 갱신 완료. WAF 쿨다운 20초...")
             await asyncio.sleep(20)
@@ -496,8 +535,7 @@ async def main():
             # WAF 우회 딜레이
             await asyncio.sleep(random.uniform(DELAY_MIN, DELAY_MAX))
 
-        await ctx.close()
-        await browser.close()
+        await page.close()
 
     # 최종 저장
     if all_records:
